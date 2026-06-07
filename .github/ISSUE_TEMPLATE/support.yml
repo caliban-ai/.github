@@ -1,0 +1,20 @@
+name: Support / question
+description: Ask a question about using the project
+labels: ["kind/support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        For confirmed bugs or feature ideas, please use the **Bug report** or **Feature request** templates instead.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you've tried
+    validations:
+      required: false
